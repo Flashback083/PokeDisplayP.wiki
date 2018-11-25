@@ -6,3 +6,5 @@ Hey ! Its small plugin, so everything you need will be on this page !
 <br>``/pdisplay <slot> [player]``
 <br>Permission : 
 <br>``pokedisplay.command.pokedisplay``
+<br>Dependecie : 
+<br>This plugin need PixelExtras to work !
